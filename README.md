@@ -4,7 +4,7 @@ Windows-Tool für Akzentfarben, Effekte und Figuren auf **BMW NBT Evo mit iDrive
 
 ## Download
 
-[Shego_f82 iDrive 1.5.4 für Windows x64](https://github.com/cr0ssfreak/shego_f82_idrive/releases/download/v1.5.4/Shego_f82-iDrive-1.5.4-Windows-x64.exe) · [Release](https://github.com/cr0ssfreak/shego_f82_idrive/releases/tag/v1.5.4)
+[Shego_f82 iDrive 1.5.5 für Windows x64](https://github.com/cr0ssfreak/shego_f82_idrive/releases/download/v1.5.5/Shego_f82-iDrive-1.5.5-Windows-x64.exe) · [Release](https://github.com/cr0ssfreak/shego_f82_idrive/releases/tag/v1.5.5)
 
 ## So nutzt du das Programm
 
@@ -15,6 +15,8 @@ Windows-Tool für Akzentfarben, Effekte und Figuren auf **BMW NBT Evo mit iDrive
 
 Zum Entfernen die gewünschten bereits installierten Funktionen auswählen, auf **Deinstallieren** klicken und den angezeigten Plan bestätigen. Die übrigen Funktionen und ihre Einstellungen bleiben erhalten.
 
+Die .log-Dateien werden direkt neben der gestarteten EXE gespeichert.
+
 ## Am Fahrzeug geprüfte Softwarestände
 
 | Softwarestand | Prüfergebnis mit früheren Programmständen |
@@ -22,10 +24,10 @@ Zum Entfernen die gewünschten bereits installierten Funktionen auswählen, auf 
 | `NBTevo_R19144I` | Akzentfarben, Effekte und Figur installiert und technisch geprüft. Menüs und Figur nach Neustart zusätzlich im Fahrzeug bedient. |
 | `NBTevo_V20153I` | Akzentfarben, Effekte und Figur installiert und nach Neustart technisch geprüft. |
 
-Die Windows-EXE **1.5.4** wurde lokal auf Deutsch und Englisch getestet. Für das enthaltene Fahrzeugpaket **1.0.13** steht ein eigener Fahrzeugtest aus.
+Die Windows-EXE **1.5.5** wurde lokal auf Deutsch und Englisch getestet. Für das enthaltene Fahrzeugpaket **1.0.13** steht ein eigener Fahrzeugtest aus.
 
 Der Installer prüft die tatsächliche Menüstruktur und die benötigten Schnittstellen. Bei Akzentfarben prüft er zusätzlich die Originalgrafiken und Shader. Weitere ID6-Stände können bei bestandener Prüfung kompatibel sein.
 
 ## Bibliotheksquellen
 
-[Zugehöriges Quellpaket der Laufzeitbibliotheken](https://github.com/cr0ssfreak/shego_f82_idrive/releases/download/v1.5.4/Shego_f82-iDrive-1.5.4-Bibliotheksquellen.zip) · Die EXE enthält die zum Start benötigte Laufzeit. Hinweise zu den Bibliotheken stehen nach dem ersten Start im entpackten Programmordner in `LIZENZEN.txt`.
+[Zugehöriges Quellpaket der Laufzeitbibliotheken](https://github.com/cr0ssfreak/shego_f82_idrive/releases/download/v1.5.5/Shego_f82-iDrive-1.5.5-Bibliotheksquellen.zip) · Die EXE enthält die zum Start benötigte Laufzeit. Hinweise zu den Bibliotheken stehen nach dem ersten Start im entpackten Programmordner in `LIZENZEN.txt`.
